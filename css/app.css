@@ -1,0 +1,80 @@
+/*reglas generales*/
+
+/*Media Query*/
+
+/** Reescribir colores */
+
+/** Productos */
+
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+    font-family: 'Raleway', sans-serif; /* tu fuente para todo el HTML */
+  }
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    font-family: "Raleway", sans-serif;
+    
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 2rem; /* opcional para separar del contenido */
+}
+
+h1 {
+    font-size: 5rem; /* 5rem = 50px */
+}
+
+h2 {
+    font-size: 4rem; /* 4rem = 40px */
+}
+
+h3 {
+    font-size: 4rem; /* 4rem = 40px */
+}
+
+.hero-image{
+    min-height: 50rem;
+    background-image: url(../images/principal.jpg); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 100%;
+}
+
+.hero-image div {
+    min-height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0000006e;
+    color: white;
+}
+
+.hero-image div > h2 {
+    font-size: 4rem;
+}
+
+.btn-success {
+    background-color: greenyellow;
+}
+
+.btn-success:hover {
+    background-color:rgb(173, 244, 66);
+}
+
+
+
+  body {
+    font-family: 'Raleway', sans-serif; /* fuente para todo el cuerpo */
+    font-size: 1.6rem; /* tamaño de fuente = 16px */
+    line-height: 2; /* distancia entre líneas */
+}
